@@ -1,0 +1,14 @@
+{
+  "title": "ML Lesion Explainability",
+  "subtitle": "Grad-CAM saliency heatmaps reveal which leaf regions the ML model analyzed",
+  "heatmapOverlay": "Heatmap Overlay",
+  "originalImage": "Original Photo",
+  "gradCamView": "Grad-CAM Activation",
+  "whatAiSaw": "Where the ML Model Focused",
+  "explanationDesc": "Red and yellow zones show high ML model attention matching necrotic borders, chlorosis, and fungal lesions. Blue zones indicate healthy leaf tissue.",
+  "redZone": "High Attention (Lesions)",
+  "yellowZone": "Medium Attention (Discoloration)",
+  "blueZone": "Low Attention (Healthy Tissue)",
+  "modelConfidence": "Confidence in Focused Regions",
+  "verifiedByAgronomist": "Validated against Indian ICAR disease hallmarks"
+}

@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+.expo/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.production
+.firebase/*.json
+!.firebase/service-account.example.json
+*firebase-adminsdk*.json
+google-services.json
+*/google-services.json
+!google-services.example.json
+!*/google-services.example.json
+
+# Build outputs
+dist/
+build/
+*.apk
+*.aab
+*.ipa
+
+# ML model weights (large files)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+!backend/app/ml/weights/sarox_agridetect/*.onnx
+!backend/app/ml/weights/sarox_agridetect/*.json
+*.tflite
+*.pb
+ml/models/weights/
+ml/datasets/raw/
+ml/datasets/processed/
+data/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.db
+*.sqlite*
+backend/uploads/
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Uploads and User Media
+uploads/
+backend/uploads/
+*.jpg
+*.jpeg
+*.png
+!logo/*.png
+!mobile/assets/*.png
+!mobile/assets/**/*.png
+!Tomato Leaf/*.jpg
+
+# Misc
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
